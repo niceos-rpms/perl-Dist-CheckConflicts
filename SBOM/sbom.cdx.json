@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Dist-CheckConflicts"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Dist-CheckConflicts",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Dist-CheckConflicts"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.11-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7473fec520633e68f9e79297f4e7ad15d308e1b1506f9f78d6c9c432345d945c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e8f4d0d2e15c64d23ee8122bb15fe8e16e9fc401d631b186756bf5df9efd0165"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Dist-CheckConflicts@0.11-1",
+      "type": "library",
+      "version": "0.11-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ea844b9686c94d666d9d444321d764490b2cde2f985c4165b4c2c77665caedc4"
+        }
+      ],
+      "name": "Dist-CheckConflicts-0.11.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/Dist/Dist-CheckConflicts-0.11.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Dist-CheckConflicts-0.11.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Dist-CheckConflicts"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Dist-CheckConflicts",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Dist-CheckConflicts"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.11-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "7473fec520633e68f9e79297f4e7ad15d308e1b1506f9f78d6c9c432345d945c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e8f4d0d2e15c64d23ee8122bb15fe8e16e9fc401d631b186756bf5df9efd0165"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Dist-CheckConflicts@0.11-1",
+      "type": "library",
+      "version": "0.11-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

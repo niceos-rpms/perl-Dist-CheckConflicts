@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Dist-CheckConflicts-0.11.tar.gz",
+      "gost12": "ef2ea2ce9c9a9f36b185c1c43ac95731adf7ea205ccac7de4a48138cd7a72587",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Dist-CheckConflicts-0.11.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Dist/Dist-CheckConflicts-0.11.tar.gz",
+      "sha256": "ea844b9686c94d666d9d444321d764490b2cde2f985c4165b4c2c77665caedc4",
+      "size": 19964,
+      "token": "https://cpan.metacpan.org/modules/by-module/Dist/Dist-CheckConflicts-0.11.tar.gz",
+      "wanted": "Dist-CheckConflicts-0.11.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Dist-CheckConflicts",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.11-1",
+    "name": "perl-Dist-CheckConflicts",
+    "release": "1",
+    "version": "0.11"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Dist-CheckConflicts.spec",
+    "gost12": "aaf73709c47c62680fcced45844dca0eda5a41d8b0b406613e2f0f41c2a7a065",
+    "preprocessed_sha256": "2fda8163626726805a342e1fafb074c84d163d4b7d25fdfb99fce19f15868075",
+    "sha256": "7473fec520633e68f9e79297f4e7ad15d308e1b1506f9f78d6c9c432345d945c"
+  }
+}

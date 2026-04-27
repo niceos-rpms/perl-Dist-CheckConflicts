@@ -1,0 +1,101 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-dist-checkconflicts:perl-dist-checkconflicts:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(Module::Runtime) >= 0.009",
+      "perl(Test::More) >= 0.88"
+    ],
+    "Requires": [
+      "perl(Module::Runtime) >= 0.009"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Dist-CheckConflicts@0.11-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "e8f4d0d2e15c64d23ee8122bb15fe8e16e9fc401d631b186756bf5df9efd0165",
+  "metadata_format": 2,
+  "package_dir": "perl-Dist-CheckConflicts",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Dist-CheckConflicts.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Dist-CheckConflicts-0.11.tar.gz",
+        "gost12": "ef2ea2ce9c9a9f36b185c1c43ac95731adf7ea205ccac7de4a48138cd7a72587",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Dist-CheckConflicts-0.11.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/Dist/Dist-CheckConflicts-0.11.tar.gz",
+        "sha256": "ea844b9686c94d666d9d444321d764490b2cde2f985c4165b4c2c77665caedc4",
+        "size": 19964,
+        "token": "https://cpan.metacpan.org/modules/by-module/Dist/Dist-CheckConflicts-0.11.tar.gz",
+        "wanted": "Dist-CheckConflicts-0.11.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.11-1",
+    "gost12": "aaf73709c47c62680fcced45844dca0eda5a41d8b0b406613e2f0f41c2a7a065",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Dist-CheckConflicts",
+    "preprocessed_sha256": "2fda8163626726805a342e1fafb074c84d163d4b7d25fdfb99fce19f15868075",
+    "release": "1",
+    "sha256": "7473fec520633e68f9e79297f4e7ad15d308e1b1506f9f78d6c9c432345d945c",
+    "summary": "Declare version conflicts for your dist",
+    "url": "https://metacpan.org/release/Dist-CheckConflicts",
+    "version": "0.11"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
